@@ -1,0 +1,25 @@
+<h2>Add Expense</h2>
+
+<h3 id="premiumMsg"></h3>
+
+<button id="leaderboardBtn">Show Leaderboard</button>
+
+<form onsubmit="addExpense(event)">
+
+<input type="number" id="amount" placeholder="Amount">
+
+<input type="text" id="description" placeholder="Description">
+
+<button>Add Expense</button>
+
+</form>
+
+<ul id="list"></ul>
+
+<ul id="leaderboard"></ul>
+
+<!-- Axios Library -->
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<!-- Your JS -->
+<script src="js/dashboard.js"></script>
